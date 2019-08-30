@@ -37,7 +37,7 @@ Output and error files will appear when the job ends. Some useful variables are:
 * `$PBS_O_WORKDIR`: Work directory in which the `qsub` command was executed.
 * `$TMPDIR`: Temporary directory created on the node. This is deleted at the end of the job, so any files you need from here must be copied back to somewhere permanent.
 
-[More information about storage on the ARC systems can be found here.] (https://www.arc.vt.edu/storage/)
+[More information about storage on the ARC systems can be found here.](https://www.arc.vt.edu/storage/)
 
 # SLURM Job Scheduler
 
