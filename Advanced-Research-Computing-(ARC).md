@@ -1,6 +1,6 @@
 # Introduction
 
-The [Advanced Research Computing (ARC) systems](https://www.arc.vt.edu) systems at Virginia Tech are a group of supercomputer clusters. We use them for most of our calculations.
+The [Advanced Research Computing (ARC) systems](https://www.arc.vt.edu) at Virginia Tech are a group of supercomputer clusters. We use them for most of our calculations.
 
 # PBS Job Scheduler
 
