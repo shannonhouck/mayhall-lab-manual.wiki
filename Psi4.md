@@ -1,6 +1,6 @@
 # Introduction
 
-Psi4 is an open-source quantum chemistry package. Its main interface is Python-based. There are two ways to use Psi4. You can construct a Psi4 input file in the format expected by the parser and run it with the Psi4 program. Alternately, you can import and use Psi4 as a Python module; this approach is often referred to as Psi4API and, since it’s generally more flexible, is the approach we’ll be focusing on here.
+Psi4 is an open-source quantum chemistry package. You can explore its [GitHub here](https://github.com/psi4/psi4) and its [documentation here](http://www.psicode.org/psi4manual/1.2/index.html). Its main interface is Python-based. There are two ways to use Psi4. You can construct a Psi4 input file in the format expected by the parser and run it with the Psi4 program. Alternately, you can import and use Psi4 as a Python module; this approach is often referred to as Psi4API and, since it’s generally more flexible, is the approach we’ll be focusing on here.
 
 # Setting Up A Psi4 File
 
@@ -20,7 +20,7 @@ opts = {'basis': 'sto-3g'}
 psi4.set_options(opts)
 E = psi4.energy('scf', molecule=h2o)
 ```
-There are multitudes of methods and options to choose from, most of which are covered thoroughly in the Psi4 documentation and samples. [Click here for more information.](http://www.psicode.org/psi4manual/1.2/index.html) Once you’ve created the input file, the program can then be run from the command line:
+There are multitudes of methods and options to choose from, most of which are covered thoroughly in the Psi4 documentation and samples. Once you’ve created the input file, the program can then be run from the command line:
 ```
 $ psi4 [filename].dat
 ```
@@ -81,6 +81,5 @@ exit;
 * [Psi4 GitHub](https://github.com/psi4/psi4)
 * [Psi4 Help Forum](http://forum.psicode.org/t/welcome-to-the-psi4-forum/8)
 * [Easy Psi4 Installation](http://vergil.chemistry.gatech.edu/nu-psicode/install.html)
-
 
 
