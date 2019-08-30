@@ -6,7 +6,6 @@ A DNS allows you to “name” your workstation on the network, so you can use `
 
 To set these up, do the following:
 
-To set these up, do the following:
 
 1. Go to **Settings > Network**.
 
