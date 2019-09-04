@@ -33,7 +33,30 @@ https://www.nis.vt.edu/ServicePortfolio/Network/RemoteAccess-VPN.html
 
 However, if you have a Linux machine, don’t want to deal with the hassle of a VPN, and/or want to stick it to the man, you may want to consider opening a port on your workstation. Someday, our IT department may consider this a security risk. Today is not that day.
 
-[ Under construction!! ]
+You can check which ports are open using the following command:
+```
+$ netstat -antu | grep LISTEN 
+```
+This should produce output that looks like this:
+```
+tcp        0      0 0.0.0.0:1011            0.0.0.0:*               LISTEN     
+tcp        0      0 127.0.0.53:53           0.0.0.0:*               LISTEN     
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN     
+tcp        0      0 127.0.0.1:631           0.0.0.0:*               LISTEN     
+tcp        0      0 0.0.0.0:17500           0.0.0.0:*               LISTEN     
+tcp        0      0 127.0.0.1:17600         0.0.0.0:*               LISTEN     
+tcp        0      0 127.0.0.1:17603         0.0.0.0:*               LISTEN     
+tcp6       0      0 :::80                   :::*                    LISTEN     
+tcp6       0      0 :::1011                 :::*                    LISTEN     
+tcp6       0      0 :::22                   :::*                    LISTEN     
+tcp6       0      0 ::1:631                 :::*                    LISTEN     
+tcp6       0      0 :::17500                :::*                    LISTEN 
+```
+To SSH into a particular port, use the `-p` argument:
+```
+$ ssh shouck@spektor.chem.vt.edu -p22
+```
+Port 22 is the default and as such is likely protected. You may need to open a port.
 
 # Setting Up RSA Keys
 
