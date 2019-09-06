@@ -60,4 +60,4 @@ Port 22 is the default and as such is likely protected. You may need to open a p
 
 # Setting Up RSA Keys
 
-[ Under construction!! ]
+[Click here for a useful tutorial on setting up keys.](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2) This will allow you to ssh into workstations and the ARC clusters without having to enter a password or go through the DUO authentication process.
