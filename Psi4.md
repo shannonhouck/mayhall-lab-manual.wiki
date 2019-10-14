@@ -37,6 +37,10 @@ You’ll have to do this every time you log in or start an interactive job, and 
 
 Note that because Anaconda has its own Python version, you may have to remove any other Pythons you may have loaded to avoid errors. Doing a module purge before you start the process should do the trick.
 
+### Updating Psi4 on the cluster
+
+The Psi4 version on the cluster has been installed using Anaconda. To update it, [follow the instructions here for updating the Psi4 binary](http://www.psicode.org/psi4manual/master/conda.html#how-to-update-a-psi4-binary). (Note that the version on the cluster uses the nightly developer build.)
+
 ## Sample Psi4 Job Submission Script (ARC)
 
 A full sample PBS job submission script for Psi4 on the ARC clusters is shown below:
