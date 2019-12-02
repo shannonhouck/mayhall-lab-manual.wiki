@@ -1,3 +1,59 @@
+# Installing LibRASSF (Q-Chem Version)
+
+## General Instructions
+
+Obtain the necessary source code (use –username keyword if needed):
+```
+svn co https://jubilee.q-chem.com/svnroot/qchem/branches/librassf/ librassf-dev
+```
+
+Change to new directory and configure:
+```
+cd rassf
+./configure
+```
+(NOTE: You may need to change the keywords in the configure file to compile without MPI and without ccman2.)
+
+To update, use
+```
+svn up
+```
+Change to build directory and compile:
+```
+cd build
+make -j4
+make install
+```
+You may also need to download and link to the QCAUX file:
+```
+svn co https://jubilee.q-chem.com/svnroot/qcaux/trunk qcaux
+cd qcaux
+wget http://www.q-chem.com/download/qc_latest/drivers/drivers.small.tar.gz
+tar xzf drivers.small.tar.gz
+```
+
+Set up the QC variables as needed (see .bashrc for examples).
+
+## On NewRiver
+
+Do the same thing as above, but first purge modules and load the following:
+```
+module purge
+module load cmake
+module load intel mkl
+```
+
+## Running LibRASSF Exclusively (Fast Build)
+
+Sometimes, you may want to work on the LibRASSF code without making the compiler slog 
+through all of the unnecessary libraries every time you recompile. In this case, you 
+probably want to use the version of this package from the Q-Chem incubator:
+```
+svn co https://jubilee.q-chem.com/svnroot/qchem/incubator/librassf/ librassf-dev
+```
+You can compile this using the same instructions as above. **Note that this isn't a full 
+copy of Q-Chem and should only be used for development work!**
+
 # Running Q-Chem On The Cluster
 
 Add the following to the .bashrc file in your home directory:
