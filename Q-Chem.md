@@ -18,7 +18,7 @@ To update, use
 ```
 svn up
 ```
-Change to build directory and compile:
+Change to build directory and compile (make sure you use Intel 18):
 ```
 cd build
 make -j4
