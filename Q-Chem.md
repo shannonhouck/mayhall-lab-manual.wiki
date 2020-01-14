@@ -54,6 +54,38 @@ svn co https://jubilee.q-chem.com/svnroot/qchem/incubator/librassf/ librassf-dev
 You can compile this using the same instructions as above. **Note that this isn't a full 
 copy of Q-Chem and should only be used for development work!**
 
+## Compiling For Debugging/Profiling
+
+You can use the `relwdeb` keyword when configuring to enable debugging and profiling info:
+```
+module load gcc/6.1.0
+./configure relwdeb
+cd build
+make -j24
+```
+Then, you can use Valgrind to profile the code. A sample submit script with Valgrind:
+```
+#PBS -l walltime=00:01:00:00
+#PBS -l nodes=1:ppn=24
+#PBS -l mem=120GB
+#PBS -q nmayhall_lab
+#PBS -A qcvt_doe
+#PBS -W group_list=nmayhall_lab
+#PBS -n
+
+source ~/bashrc.qchem.librassf-dev
+module load gcc/6.1.0
+module load valgrind
+
+cd $PBS_O_WORKDIR
+valgrind --tool=callgrind -v qchem horseshoe_def2svp_librassf.in
+
+exit;
+```
+This should generate many different `callgrind.out.JOBID` files. These can be opened 
+with vim, but the output isn't very human-readable, so it's recommended that you visualize  
+the output using some type of GUI (ex. KCachegrind, or QCachegrind for Macs).
+
 # Running Q-Chem On The Cluster
 
 Add the following to the .bashrc file in your home directory:
