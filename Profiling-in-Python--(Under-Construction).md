@@ -21,3 +21,8 @@ Python has several tools for profiling that I've ended up using while working on
     https://github.com/rkern/line_profiler
 
     The installation and usage are explained quite well in the documentation.  I have had issues with getting this tool to log its results.  If you come across this issue, you can just use the -v flag when you call it and print the results to stdout.  This method of profiling is nice since it is inherently more detailed than cProfile.  I have had trouble with using this profiler to help tweak my code, only to discover that I've been (apparently) minimizing profiler overhead rather than increasing the speed of the code.
+
+3.  pyinstrument
+    Sampling tool- apparently this reduces a bias in overhead toward short, frequently called functions, since it doesn't track individual calls.  It doesn't seem to be compatible with snakeviz, but it spits out a pretty readable summary.  Found at:
+
+    https://github.com/joerick/pyinstrument
