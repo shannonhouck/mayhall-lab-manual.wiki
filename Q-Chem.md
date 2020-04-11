@@ -4,12 +4,12 @@
 
 Obtain the necessary source code (use –username keyword if needed):
 ```
-svn co https://jubilee.q-chem.com/svnroot/qchem/branches/librassf/ librassf-dev
+svn co https://jubilee.q-chem.com/svnroot/qchem/trunk qchem
 ```
 
 Change to new directory and configure:
 ```
-cd rassf
+cd qchem
 ./configure
 ```
 (NOTE: You may need to change the keywords in the configure file to compile without MPI and without ccman2.)
