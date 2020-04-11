@@ -1,6 +1,6 @@
 # Installing LibRASSF (Q-Chem Version)
 
-## General Instructions
+## General Instructions For Q-Chem Installation
 
 Obtain the necessary source code (use –username keyword if needed):
 ```
